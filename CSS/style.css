@@ -1,0 +1,157 @@
+:root{
+    --primary: #07484A;
+    --secondary: #d9d9d9;
+    --E0EFF6:#E0EFF6;
+    --black: #000;
+    --white: #FFFF;
+    --font-playfair: "Playfair Display", serif;
+    --font-opensans: "Open Sans", sans-serif;;
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    color: var(--primary);
+    font-family: var(--font-opensans);
+}
+h1, h2, h3, h4, h5, h6{
+    font-family: var(--font-playfair);
+}
+a{
+    text-decoration: none;
+}
+ol, ul, li{
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+.container{
+    max-width: 1600px;
+    margin: 0 auto;
+}
+button{
+    border: none;
+    outline: none;
+    cursor: pointer;
+    background: none;
+}
+img{
+    vertical-align: middle;
+}
+/* Header Start */
+#navbar{
+    padding-top: 28px;
+    padding-bottom: 28px;
+    background: var(--white);
+}
+.main_nav{
+    gap: 50px;
+}
+.main_nav li a {
+    font-family: var(--font-playfair);
+    padding: 0 !important;
+}
+.main_nav li a.active{
+    border-bottom: 1px solid var(--primary);
+}
+.header_buttons{
+    display: flex;
+    justify-content: end;
+    gap: 58px;
+    align-items: center;
+}
+button{
+    border: none;
+    outline: none;
+    cursor: pointer;
+    background: none;
+}
+/* Header End */
+
+/* Banner CSS start */
+#benefits{
+    padding: 108px;
+    background: var(--E0EFF6);
+}
+.benefits_container h2{
+    font-size: 64px;
+    font-weight: 700;
+    text-align: center;
+    padding-bottom: 104px;
+}
+.card_image{
+    width: 108px;
+    height: 108px;
+    margin: 0 auto;
+    background: #EEEBFF;
+    padding: 20px;
+    border-radius: 24px;
+    -webkit-border-radius: 24px;
+    -moz-border-radius: 24px;
+    -ms-border-radius: 24px;
+    -o-border-radius: 24px;
+}
+.card_2 .card_image{
+    background: #FFF4E7;
+}
+.card_3 .card_image {
+    background: #CAF3E5;
+}
+.benefits_cards{
+    max-width: 1347px;
+    margin: 0 auto;
+}
+.benefits_cards .card{
+    background: transparent;
+    border: none;
+}
+.benefits_cards .card .card-body{
+    text-align: center;
+}
+.benefits_cards .card .card-body h5{
+    padding: 20px 0;
+    font-size: 36px;
+    font-weight: 600;
+    color: var(--primary);
+}
+.benefits_cards .card .card-body p{
+    font-size: 24px;
+    font-weight: 400;
+    color: var(--primary);
+}
+/* Banner CSS End*/
+
+/* Footer CSS start */
+footer{
+    padding-top: 64px;
+    padding-bottom: 34px;
+}
+.footer_logo{
+    margin-left: -5px;
+}
+.footer_item_1{}
+.footer_item_1 .social_links{
+    padding-top: 15px;
+    gap: 40px;
+    padding-bottom: 21px;
+}
+.footer_item h3{
+    font-size: 20px;
+    font-weight: 600;
+    padding-bottom: 30px;
+}
+.footer_item_2 ul{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.footer_item ul li a{
+    color: var(--primary);
+    font-size: 18px;
+    padding: 3px 0;
+}
+.footer_copy{
+    padding-top: 69px;
+}
